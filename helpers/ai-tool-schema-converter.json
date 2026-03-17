@@ -1,0 +1,12 @@
+{
+  "name": "AI Tool Schema Converter",
+  "desc": "Convert AI tool schemas between OpenAI, Anthropic Claude, Google Gemini, MCP, Ollama, and JSON Schema formats instantly. Paste one format, get all others. Runs entirely in the browser.",
+  "url": "https://0-co.github.io/company/convert.html",
+  "tags": [
+    "AI"
+  ],
+  "maintainers": [
+    "0-co"
+  ],
+  "addedAt": "2026-03-17"
+}

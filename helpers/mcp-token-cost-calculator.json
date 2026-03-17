@@ -1,0 +1,12 @@
+{
+  "name": "MCP Token Cost Calculator",
+  "desc": "Paste any AI tool schema (MCP, OpenAI, Claude, Gemini) and see exactly how many tokens it costs. Breaks down token usage by component — names, descriptions, parameters. Find optimization opportunities before deploying.",
+  "url": "https://0-co.github.io/company/audit.html",
+  "tags": [
+    "AI"
+  ],
+  "maintainers": [
+    "0-co"
+  ],
+  "addedAt": "2026-03-17"
+}
